@@ -1,53 +1,53 @@
 {
- "actualizado": "11/12/2026 08:02",
+ "actualizado": "12/12/2026 03:27",
  "tipos": {
   "oficial": {
    "n": "Oficial",
    "c": 1605.0,
    "v": 1655.0,
-   "var": 0.3,
+   "var": 0.0,
    "brecha": null
   },
   "bolsa": {
    "n": "MEP",
-   "c": 1649.7,
-   "v": 1659.1,
-   "var": -0.91,
-   "brecha": 0.2
+   "c": 1650.8,
+   "v": 1665.4,
+   "var": 0.38,
+   "brecha": 0.6
   },
   "contadoconliqui": {
    "n": "Contado con liqui",
-   "c": 1752.0,
-   "v": 1756.3,
-   "var": 0.06,
-   "brecha": 6.1
+   "c": 1758.9,
+   "v": 1761.2,
+   "var": 0.28,
+   "brecha": 6.4
   },
   "blue": {
    "n": "Blue",
-   "c": 1650.0,
-   "v": 1670.0,
-   "var": -0.3,
-   "brecha": 0.9
+   "c": 1660.0,
+   "v": 1680.0,
+   "var": 0.6,
+   "brecha": 1.5
   },
   "cripto": {
    "n": "Cripto",
-   "c": 1745.71,
-   "v": 1749.64,
-   "var": 0.22,
-   "brecha": 5.7
+   "c": 1754.43,
+   "v": 1758.5,
+   "var": 0.51,
+   "brecha": 6.3
   },
   "tarjeta": {
    "n": "Tarjeta",
    "c": 2086.5,
    "v": 2151.5,
-   "var": 0.3,
+   "var": 0.0,
    "brecha": 30.0
   },
   "mayorista": {
    "n": "Mayorista",
-   "c": 1619.0,
-   "v": 1628.0,
-   "var": 0.18,
+   "c": 1620.0,
+   "v": 1629.0,
+   "var": 0.06,
    "brecha": -1.6
   }
  }
