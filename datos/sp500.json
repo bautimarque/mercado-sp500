@@ -1,17 +1,17 @@
 {
- "actualizado": "11/12/2026 08:03",
- "datos_al": "2026-12-10",
+ "actualizado": "12/12/2026 08:22",
+ "datos_al": "2026-12-11",
  "indice": {
-  "p": 7046.57,
-  "da": -10.2,
-  "dm": 20.7,
-  "r": 2.3
+  "p": 7066.17,
+  "da": -9.9,
+  "dm": 21.0,
+  "r": 2.4
  },
  "empresas": 502,
- "arriba_200s": 72,
- "en_promedio": 49,
- "subio_fuerte": 3,
- "con_cedear": 161,
- "en_promedio_cedear": 16,
+ "arriba_200s": 71,
+ "en_promedio": 50,
+ "subio_fuerte": 2,
+ "con_cedear": 162,
+ "en_promedio_cedear": 15,
  "subio_fuerte_cedear": 1
 }
