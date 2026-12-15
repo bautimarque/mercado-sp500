@@ -1,5 +1,5 @@
 {
- "actualizado": "15/12/2026 07:42",
+ "actualizado": "15/12/2026 12:35",
  "tipos": {
   "oficial": {
    "n": "Oficial",
@@ -10,30 +10,30 @@
   },
   "bolsa": {
    "n": "MEP",
-   "c": 1658.9,
-   "v": 1672.0,
-   "var": 0.4,
-   "brecha": 1.0
+   "c": 1663.8,
+   "v": 1665.1,
+   "var": -0.02,
+   "brecha": 0.6
   },
   "contadoconliqui": {
    "n": "Contado con liqui",
-   "c": 1759.2,
-   "v": 1764.0,
-   "var": 0.16,
-   "brecha": 6.6
+   "c": 1761.3,
+   "v": 1761.8,
+   "var": 0.03,
+   "brecha": 6.5
   },
   "blue": {
    "n": "Blue",
-   "c": 1680.0,
-   "v": 1700.0,
-   "var": 1.19,
-   "brecha": 2.7
+   "c": 1685.0,
+   "v": 1705.0,
+   "var": 1.49,
+   "brecha": 3.0
   },
   "cripto": {
    "n": "Cripto",
-   "c": 1754.15,
-   "v": 1760.73,
-   "var": 0.14,
+   "c": 1755.69,
+   "v": 1761.27,
+   "var": 0.17,
    "brecha": 6.4
   },
   "tarjeta": {
