@@ -1,9 +1,9 @@
 {
- "actualizado": "12/12/2026 08:21",
+ "actualizado": "15/12/2026 07:42",
  "plazo_fijo_nacion": 19.25,
  "plazo_fijo_max": {
-  "n": "Banco BICA",
-  "tna": 24.0
+  "n": "Banco de Comercio",
+  "tna": 24.15
  },
  "inflacion_mensual": {
   "v": 2.2,
@@ -14,7 +14,7 @@
   "f": "2026-10-31"
  },
  "tamar": {
-  "v": 25.0625,
-  "f": "2026-12-10"
+  "v": 25.25,
+  "f": "2026-12-11"
  }
 }
