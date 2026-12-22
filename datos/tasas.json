@@ -1,9 +1,9 @@
 {
- "actualizado": "21/12/2026 23:48",
+ "actualizado": "22/12/2026 16:51",
  "plazo_fijo_nacion": 20.25,
  "plazo_fijo_max": {
-  "n": "Banco de Comercio",
-  "tna": 24.15
+  "n": "Banco Meridian",
+  "tna": 24.25
  },
  "inflacion_mensual": {
   "v": 1.5,
