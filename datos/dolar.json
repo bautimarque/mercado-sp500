@@ -1,5 +1,5 @@
 {
- "actualizado": "24/12/2026 22:34",
+ "actualizado": "25/12/2026 16:15",
  "tipos": {
   "oficial": {
    "n": "Oficial",
@@ -12,7 +12,7 @@
    "n": "MEP",
    "c": 1597.0,
    "v": 1928.8,
-   "var": 15.98,
+   "var": 0.0,
    "brecha": 16.5
   },
   "contadoconliqui": {
@@ -33,7 +33,7 @@
    "n": "Cripto",
    "c": 1744.32,
    "v": 1749.86,
-   "var": 0.02,
+   "var": 0.0,
    "brecha": 5.7
   },
   "tarjeta": {
