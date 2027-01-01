@@ -1,5 +1,5 @@
 {
- "actualizado": "31/12/2026 22:59",
+ "actualizado": "01/01/2027 17:45",
  "tipos": {
   "oficial": {
    "n": "Oficial",
@@ -31,10 +31,10 @@
   },
   "cripto": {
    "n": "Cripto",
-   "c": 1753.79,
-   "v": 1768.75,
-   "var": 0.69,
-   "brecha": 6.9
+   "c": 1751.49,
+   "v": 1765.55,
+   "var": -0.18,
+   "brecha": 6.7
   },
   "tarjeta": {
    "n": "Tarjeta",
